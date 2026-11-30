@@ -13,7 +13,7 @@ toc-title: "On this page"
 
 **15** published SCI journal articles, **9** of them as First/Corresponding Author (\*), **1** Highly Cited Paper
 <br>
-Google Scholar Citation: **388**; h-index=**9**; i10-index=**7** (2026.11)
+Google Scholar Citation: **390**; h-index=**9**; i10-index=**7** (2026.11)
 
 ## Journal articles
 
@@ -43,6 +43,8 @@ Google Scholar Citation: **388**; h-index=**9**; i10-index=**7** (2026.11)
 ### Under Review
 
 -- Coupled hydro-structural analysis of reinforced heave plates under forced oscillations
+
+--Physics-guided Fourier neural operator for spatially distributed acceleration time-history prediction of floating shock-test platforms
 
 
 ### 2026
