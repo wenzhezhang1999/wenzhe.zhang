@@ -1,0 +1,42 @@
+---
+title: ""
+pagetitle: "News | Wenzhe Zhang"
+description: "Milestones, funded projects and major awards."
+body-classes: publications-view
+page-layout: full
+toc: false
+lightbox: true
+---
+
+<!--
+HOW TO ADD NEWS
+1. Put the photo in images/news/ (a landscape photo around 1600 px wide works best).
+2. Copy the block below and paste it under "## News", above the newest item.
+   - "date" is what shows in the left column. Always use year and month: 2027.03
+   - The first paragraph is the headline; the next paragraphs are the description.
+   - The image line can go anywhere inside the block; fig-alt describes the photo
+     for screen readers. Leave the image line out if there is no photo.
+   - Links work as usual: [text](https://...)
+
+::: {.news-item date="2027.03"}
+**Defended my Ph.D. thesis at Universidad Politécnica de Madrid**
+
+Thesis title, committee, or anything else you want to say.
+
+![](images/news/phd-defence.jpg){fig-alt="Photo of the Ph.D. defence"}
+:::
+-->
+
+::: {.publications-page .news-page}
+
+## News
+
+::: {.news-item date="2026.08"}
+**Received the 2025–2026 Chinese Government Award for Outstanding Self-Financed Students Abroad**
+
+Awarded by the China Scholarship Council (国家优秀自费留学生奖学金).
+
+![](images/news/csc-award-2025-2026.jpg){fig-alt="Award certificate and red certificate folder from the China Scholarship Council, 2025–2026 Award for Outstanding Overseas Study Elite, presented to Zhang Wenzhe"}
+:::
+
+:::

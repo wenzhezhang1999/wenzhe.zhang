@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+
+// Fonts are self-hosted (see @font-face in styles.css); stop Cosmo from
+// pulling Source Sans Pro from Google Fonts.
+$web-font-path: false;
+
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$font-family-base: $font-family-sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+
+$body-color: #1d2832;
+$link-color: #155a8a;
+$link-decoration: none;

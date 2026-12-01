@@ -80,7 +80,7 @@ toc: false
         <div class="record-date">2025 - 2028</div>
         <div class="record-body">
           <h3>RENEWFLOAT</h3>
-          <p class="record-place">Lead Researcher <span>Spanish National Plan Funding</span></p>
+          <p class="record-place">Core Researcher <span>Spanish National Plan Funding</span></p>
           <p class="record-detail">Design of shared mooring and multi-use floating renewable platforms.</p>
           <p class="project-funding"><span class="record-label">Funder</span>Ministry of Science, Innovation and Universities of Spain</p>
           <p class="project-funding"><span class="record-label">Grant</span>PID2024-161775OB-C21 · €125,000</p>
@@ -92,7 +92,7 @@ toc: false
         <div class="record-date">2026 - 2027</div>
         <div class="record-body">
           <h3>China–Spain Co-research Programme</h3>
-          <p class="record-place">Spanish-side Lead Researcher <span>Shanghai Sci-tech Programme</span></p>
+          <p class="record-place">Spanish-side Core Researcher <span>Shanghai Sci-tech Programme</span></p>
           <p class="record-detail">Hydrodynamic coupling and catch-escape mechanisms for fishing-gear mesh structures.</p>
           <p class="project-funding"><span class="record-label">Funder</span>Shanghai Municipal Government</p>
           <p class="project-funding"><span class="record-label">Grant</span>25HB2710100 · ¥400,000</p>
@@ -104,7 +104,7 @@ toc: false
         <div class="record-date">2023 - 2025</div>
         <div class="record-body">
           <h3>UPM-FOWT-DAMP2</h3>
-          <p class="record-place">Lead Researcher <span>Spanish National Plan Funding</span></p>
+          <p class="record-place">Core Researcher <span>Spanish National Plan Funding</span></p>
           <p class="record-detail">Hydrodynamics of motion-damping devices for floating offshore wind turbines through numerical modelling and small-scale experiments.</p>
           <p class="project-funding"><span class="record-label">Funder</span>Ministry of Science, Innovation and Universities of Spain</p>
           <p class="project-funding"><span class="record-label">Grant</span>PID2021-123437OB-C21 · €121,000</p>

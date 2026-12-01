@@ -14,7 +14,7 @@ toc: false
        src="images/profile.jpg"
        alt="Portrait of Wenzhe Zhang">
 
-  <h1 class="profile-name">Wenzhe Zhang <br>（张文哲）</h1>
+  <h1 class="profile-name">Wenzhe Zhang <br><span class="profile-name-zh" lang="zh-Hans">（张文哲）</span></h1>
   <p class="profile-affiliation">Ph.D. Candidate</p>
   <p class="profile-focus">
     Naval Architecture and Ocean Engineering<br>
@@ -123,6 +123,25 @@ toc: false
   </div>
 </section>
 
+<section id="work-experience" class="academic-section">
+  <div class="section-heading">
+    <div>
+      <h2>Professional Experience</h2>
+    </div>
+  </div>
+
+  <div class="record-list">
+    <article class="academic-record">
+      <div class="record-date">2024.09 - Present</div>
+      <div class="record-body">
+        <h3>Teaching Assistant (80h/year)</h3>
+        <p class="record-place">Universidad Polit&eacute;cnica de Madrid <span>Madrid, Spain</span></p>
+      </div>
+      <img class="org-logo" src="images/logos/upm.svg" alt="Universidad Politécnica de Madrid logo">
+    </article>
+  </div>
+</section>
+
 <section id="education" class="academic-section">
   <div class="section-heading">
     <div>
@@ -156,6 +175,43 @@ toc: false
       <img class="org-logo" src="images/logos/upm.svg" alt="Universidad Politécnica de Madrid logo">
     </article>
 
+    <article class="academic-record">
+      <div class="record-date">2020.09 - 2023.06</div>
+      <div class="record-body">
+        <h3>Master of Engineering in Hydraulic Engineering</h3>
+        <p class="record-place">Wuhan University of Technology <span>Wuhan, China</span></p>
+        <p class="record-supervisors">
+          <span class="record-label">Supervisors</span>
+          Prof. Jin Pan <span class="name-separator">and</span> Prof. Xiaobin Li
+        </p>
+        <p class="record-topic">
+          <span class="record-label">Research topics</span>
+          Ship–bridge collision, Anti-collision structures.
+        </p>
+      </div>
+      <img class="org-logo" src="images/logos/whut.png" alt="Wuhan University of Technology logo">
+    </article>
+
+    <article class="academic-record">
+      <div class="record-date">2016.09 - 2020.07</div>
+      <div class="record-body">
+        <h3>Bachelor of Engineering</h3>
+        <p class="record-place">Wuhan University of Technology <span>Wuhan, China</span></p>
+        <p class="record-detail">Harbor, Waterway, and Coastal Engineering</p>
+      </div>
+      <img class="org-logo" src="images/logos/whut.png" alt="Wuhan University of Technology logo">
+    </article>
+  </div>
+</section>
+
+<section id="research-stays" class="academic-section">
+  <div class="section-heading">
+    <div>
+      <h2>Short-term Research Stay</h2>
+    </div>
+  </div>
+
+  <div class="record-list">
     <article class="academic-record">
       <div class="record-date">2026.08 - 2026.11</div>
       <div class="record-body">
@@ -194,52 +250,6 @@ toc: false
         </p>
       </div>
       <img class="org-logo org-logo--wide" src="images/logos/uia.svg" alt="University of Agder logo">
-    </article>
-
-    <article class="academic-record">
-      <div class="record-date">2020.09 - 2023.06</div>
-      <div class="record-body">
-        <h3>Master of Engineering in Hydraulic Engineering</h3>
-        <p class="record-place">Wuhan University of Technology <span>Wuhan, China</span></p>
-        <p class="record-supervisors">
-          <span class="record-label">Supervisors</span>
-          Prof. Jin Pan <span class="name-separator">and</span> Prof. Xiaobin Li
-        </p>
-        <p class="record-topic">
-          <span class="record-label">Research topics</span>
-          Ship–bridge collision, Anti-collision structures.
-        </p>
-      </div>
-      <img class="org-logo" src="images/logos/whut.png" alt="Wuhan University of Technology logo">
-    </article>
-
-    <article class="academic-record">
-      <div class="record-date">2016.09 - 2020.07</div>
-      <div class="record-body">
-        <h3>Bachelor of Engineering</h3>
-        <p class="record-place">Wuhan University of Technology <span>Wuhan, China</span></p>
-        <p class="record-detail">Harbor, Waterway, and Coastal Engineering</p>
-      </div>
-      <img class="org-logo" src="images/logos/whut.png" alt="Wuhan University of Technology logo">
-    </article>
-  </div>
-</section>
-
-<section id="work-experience" class="academic-section">
-  <div class="section-heading">
-    <div>
-      <h2>Professional Experience</h2>
-    </div>
-  </div>
-
-  <div class="record-list">
-    <article class="academic-record">
-      <div class="record-date">2024.09 - Present</div>
-      <div class="record-body">
-        <h3>Teaching Assistant (80h/year)</h3>
-        <p class="record-place">Universidad Polit&eacute;cnica de Madrid <span>Madrid, Spain</span></p>
-      </div>
-      <img class="org-logo" src="images/logos/upm.svg" alt="Universidad Politécnica de Madrid logo">
     </article>
   </div>
 </section>

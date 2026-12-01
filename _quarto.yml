@@ -7,6 +7,7 @@ project:
   resources:
     - "files/**"
     - "images/**"
+    - "fonts/**"
 
 website:
   title: "Wenzhe Zhang"
@@ -25,13 +26,15 @@ website:
         text: Awards & Projects
       - href: supervision.qmd
         text: Supervision
+      - href: news.qmd
+        text: News
   page-footer:
     left: "© 2026 Wenzhe Zhang"
     right: "Built with Quarto"
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: false
     anchor-sections: false
