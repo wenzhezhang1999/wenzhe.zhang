@@ -279,7 +279,7 @@ a:focus-visible {
   grid-template-columns: 240px minmax(0, 1fr);
   grid-template-areas: "profile content";
   gap: clamp(40px, 5vw, 72px);
-  width: min(1140px, calc(100% - 56px));
+  width: min(1260px, calc(100% - 56px));
   margin: 0 auto;
   padding: 44px 0 110px;
 }
@@ -416,7 +416,7 @@ a:focus-visible {
 .academic-content {
   grid-area: content;
   width: 100%;
-  max-width: 820px;
+  max-width: none;
   min-width: 0;
 }
 
@@ -474,7 +474,7 @@ a:focus-visible {
 }
 
 .about-section p {
-  max-width: var(--measure);
+  max-width: none;
 }
 
 .about-lead {
@@ -753,13 +753,13 @@ a:focus-visible {
    ========================================================================== */
 
 .inner-page {
-  width: min(1120px, calc(100% - 48px));
+  width: min(1260px, calc(100% - 56px));
   margin: 0 auto;
   padding: 56px 0 100px;
 }
 
 .page-intro {
-  max-width: 820px;
+  max-width: none;
   margin-bottom: 48px;
 }
 
@@ -774,7 +774,7 @@ a:focus-visible {
 }
 
 .page-intro > p:last-child {
-  max-width: var(--measure);
+  max-width: none;
   margin-bottom: 0;
   color: var(--ink-soft);
   font-size: 1.1rem;
@@ -1022,7 +1022,7 @@ a:focus-visible {
 }
 
 .study-paper-title {
-  max-width: 820px;
+  max-width: none;
   margin: 0 0 12px;
   color: var(--ink-soft);
   font-size: 1.02rem;
@@ -1391,7 +1391,7 @@ a:focus-visible {
 /* ---------- Publications ---------- */
 
 .publications-page {
-  max-width: 1080px;
+  max-width: 1260px;
   margin: 0 auto;
   padding-bottom: 72px;
 }
@@ -1472,7 +1472,7 @@ a:focus-visible {
 
 .publications-page #journal-articles > section > p,
 .publications-page #conference-proceedings > p {
-  max-width: 78ch;
+  max-width: none;
   margin: 0 0 14px;
   padding-left: 2rem;
   text-indent: -2rem;
@@ -1493,7 +1493,7 @@ a:focus-visible {
   grid-template-columns: 84px minmax(0, 1fr) minmax(220px, 320px);
   column-gap: 28px;
   align-items: start;
-  max-width: 1040px;
+  max-width: none;
   padding: 22px 0;
   border-top: 1px solid var(--rule-soft);
 }
@@ -1521,7 +1521,7 @@ a:focus-visible {
 
 .news-page .news-item > p {
   grid-column: 2;
-  max-width: var(--measure);
+  max-width: none;
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.98rem;
