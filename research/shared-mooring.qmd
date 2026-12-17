@@ -25,6 +25,13 @@ toc: false
         </div>
       </div>
 
+      <div class="study-visuals">
+        <div class="research-figure-placeholder figure-main">
+          <figure class="research-figure figure-main">
+           <img src="../images/research/shared-mooring/T03_3BOX_40-52s_1080p.gif">
+          </figure>
+        </div>
+      </div>
 
   <!-- Add media files under images/research/floating-renewables/. -->
 </main>
